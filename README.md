@@ -1,1 +1,1 @@
-<img alt="A pixel-art developer in a camo hoodie and sunglasses types git push --force on a split keyboard. The build fails. They stare at you, slowly push a mug off the desk, and the build passes. They put a second pair of sunglasses on top of the first." src="nice.gif" width="100%">
+<img alt="A pixel-art developer in a camo hoodie and sunglasses types git push --force on a split keyboard. The build fails. They stare at you, slowly push a mug off the desk, and the build passes. They grin." src="nice.gif" width="100%">
